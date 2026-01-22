@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Status da foto 💖</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #ffffff;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      text-align: center;
+      max-width: 90%;
+    }
+
+    button {
+      padding: 15px 30px;
+      font-size: 18px;
+      border: none;
+      border-radius: 25px;
+      background-color: #ff69b4;
+      color: pink;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #ff4fa3;
+    }
+
+    .mensagem {
+      margin-top: 25px;
+      font-size: 20px;
+      color: #333;
+    }
+
+    img {
+      margin-top: 20px;
+      max-width: 300px;
+      border-radius: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <button onclick="gerar()"> Sortear </button>
+
+    <div class="mensagem" id="mensagem"></div>
+    <img id="imagem" style="display:none;">
+  </div>
+
+<script>
+  import random
+  NUM = random.randint(1, 100000)
+  print(NUM)
+
+    
+</body>
+</html>
